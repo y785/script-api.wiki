@@ -1,6 +1,6 @@
 ### Script Logic
-- [Say](#speakingscriptsay)
-- [AskMenu](#speakingscriptaskmenu)
-- [AskYesNo](#speakingscriptaskyesno)
-- [AskAccept](#speakingscriptaskyesno)
-- [AskAvatar](#speakingscriptaskavatar)
+- [Say](./Basic-Script-Examples#speakingscriptsay)
+- [AskMenu](./Basic-Script-Examples#speakingscriptaskmenu)
+- [AskYesNo](./Basic-Script-Examples#speakingscriptaskyesno)
+- [AskAccept](./Basic-Script-Examples#speakingscriptaskyesno)
+- [AskAvatar](./Basic-Script-Examples#speakingscriptaskavatar)
