@@ -1,5 +1,4 @@
-``say`` is fairly straight forward, 
-
+## SpeakingScript::say
 ##### Say do:
 While this will work correctly, see the advanced below for a better example of sending multiple say messages in a single line.
 ```
@@ -29,7 +28,6 @@ protected void work() {
     });
 }
 ```
-
 ##### Using script string builder
 ```
 protected void work() {
@@ -44,4 +42,17 @@ protected void work() {
         say(sb.toString());
 }
 ```
-
+### SpeakingScript::sayf
+``SpeakingScript::sayf`` is the same as calling ``SpeakingScript::say(MoeMatter.format(first, objects))``
+```
+protected void work() {
+    // is the same as say("Lorem ipsum dolor sit amet");
+    sayf("Lorem {} {} {} {}", "ipsum", "dolor", "sit amet");
+}
+```
+## SpeakingScript::askMenu
+Coming soon...
+## SpeakingScript::askYesNo / SpeakingScript::askAccept
+Coming soon...
+## SpeakingScript::askAvatar
+Coming soon...
