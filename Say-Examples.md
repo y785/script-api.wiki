@@ -1,4 +1,7 @@
+``say`` is fairly straight forward, 
+
 ##### Say do:
+While this will work correctly, see the advanced below for a better example of sending multiple say messages in a single line.
 ```
 protected void work() {
     // Lorem is sent, and when there is a continuation
@@ -14,7 +17,7 @@ protected void work() {
     say("ipsum"); // sends another say packet, before a response.
 }
 ```
-##### Say advanced:
+##### Say better:
 ```
 protected void work() {
     // Sends the say message with back/next properly set, where
