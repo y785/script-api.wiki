@@ -1,4 +1,4 @@
-#### Getting Started
+## Getting Started
 
 The first thing you need to do before initializing any scripts is to set the ScriptAPI Messengers. Messengers is what the API uses to deliver messages to the client. This shouldn't be too complicated, but can be time consuming. By default, **all messengers will dump their parameters into the logger, unless set**. 
 ```
@@ -19,4 +19,5 @@ Additionally, unless you are using version 92 of the client, you need to set the
 // This is used to check return values, etc.
 ScriptAPI.INSTANCE.setScriptMessageType(ScriptMessageType.SAY, 1);
 ```
+## Loading
 
