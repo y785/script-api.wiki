@@ -1,5 +1,5 @@
 - User Guide
-    - [Loading](./Loading)
+    - [Getting Started](./Getting-Started)
 - Script Logic
     - [Say](./Basic-Script-Examples#speakingscriptsay)
     - [AskMenu](./Basic-Script-Examples#speakingscriptaskmenu)
