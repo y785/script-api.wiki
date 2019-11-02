@@ -1,4 +1,5 @@
-- [Loading](./Loading)
+- User Guide
+    - [Loading](./Loading)
 - Script Logic
     - [Say](./Basic-Script-Examples#speakingscriptsay)
     - [AskMenu](./Basic-Script-Examples#speakingscriptaskmenu)
